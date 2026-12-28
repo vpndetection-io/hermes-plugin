@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vpndetection",
+  "version": "1.0.0",
+  "description": "Check IP addresses for VPNs, residential, datacenter, mobile, public and ISP proxies, Tor, privacy relays and web gateways, hosting and CDNs, crawlers and other bots, anycast, mobile carrier and satellite space, and SSH, mail, web and DNS servers and BitTorrent clients on them, and look into the VPNDetection databases and which ones your organization holds.",
+  "author": {
+    "name": "VPNDetection",
+    "email": "support@vpndetection.io",
+    "url": "https://vpndetection.io"
+  },
+  "homepage": "https://docs.vpndetection.io/integrations/hermes-agent",
+  "repository": "https://github.com/vpndetection-io/hermes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "vpn detection",
+    "proxy detection",
+    "ip intelligence",
+    "tor",
+    "fraud prevention",
+    "mcp",
+    "hermes agent"
+  ]
+}
