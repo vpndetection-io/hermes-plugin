@@ -30,7 +30,7 @@ hermes config set mcp_servers.vpndetection.url https://mcp.vpndetection.io/mcp
 hermes config set mcp_servers.vpndetection.headers.Authorization 'Bearer ${VPNDETECTION_API_KEY}'
 ```
 
-Hermes keeps the key in `~/.hermes/.env`, and its settings only name it.
+Keep the quotes as they are, and on Windows use PowerShell. Hermes saves the key in its `.env` file, and its settings only name it.
 
 ## Try it
 
@@ -52,9 +52,14 @@ A free key tells a VPN, a Tor node and a privacy relay, and gives the country an
 
 ## What it sends
 
-The plugin is settings and Markdown, and runs no code of its own. Hermes calls one address, `https://mcp.vpndetection.io/mcp`, and sends it the IP addresses and database IDs you ask about, and the user agent beside an address when there is one. Our server looks them up with the key you picked and logs each request against it, as it does any API call. The answers go to whichever model you run Hermes on. The plugin reads nothing else on your machine and stores nothing. Hermes keeps the sign-in itself, under `~/.hermes/mcp-tokens`.
+The plugin is settings and Markdown, with no code, no telemetry and nothing in the background. Once it's on:
 
-To end its access, run `hermes mcp logout vpndetection`, and disconnect Hermes Agent under Connected applications at [app.vpndetection.io/settings/account/sessions](https://app.vpndetection.io/settings/account/sessions?utm_source=readme&utm_medium=referral&utm_campaign=hermes-plugin). Our privacy policy is at [vpndetection.io/privacy](https://vpndetection.io/privacy?utm_source=readme&utm_medium=referral&utm_campaign=hermes-plugin), and questions go to support@vpndetection.io.
+- **To `https://mcp.vpndetection.io/mcp`** go the IP addresses and database IDs you ask about, and the user agent beside an address when there is one. Our server looks them up with your key and logs each request against it, as it does any API call.
+- **To `https://api.vpndetection.io`** goes the sign-in, which Hermes makes, keeps and renews. It lets our server use the key you picked, and never shows it to Hermes. A key you set yourself is kept by Hermes and sent with every call.
+- **To the model you run Hermes on** go the answers, and whatever file you ask it to go through, such as an export or a log. Take out the columns it doesn't need.
+- **On your machine**, Hermes reads the files you point it at. For questions about a whole database, the `analyze-database` skill has it use our `vpndetection` command-line tool, if you've installed it and signed in to it, to download the file (some are several GB) and count in it. Those are ordinary terminal commands, so they go through Hermes's own approvals.
+
+To end its access, run `hermes mcp logout vpndetection`, and disconnect Hermes Agent under Connected applications at [app.vpndetection.io/settings/account/sessions](https://app.vpndetection.io/settings/account/sessions?utm_source=readme&utm_medium=referral&utm_campaign=hermes-plugin). If you gave it a key, run `hermes mcp remove vpndetection` and revoke the key in the console. Our privacy policy is at [vpndetection.io/privacy](https://vpndetection.io/privacy?utm_source=readme&utm_medium=referral&utm_campaign=hermes-plugin), and questions go to support@vpndetection.io.
 
 ## Other Libraries
 
