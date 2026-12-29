@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.1 - 2026-12-29
+
+### Fixes
+
+- Skills: say what a checked file left out, and read each cell for what it holds ([`c2ad3f5`](https://github.com/vpndetection-io/hermes-plugin/commit/c2ad3f57a7138fa54b9b613985b397b46880409b))
+- Skills: ask before a long list goes past the quota, since that can be billed ([`c2ad3f5`](https://github.com/vpndetection-io/hermes-plugin/commit/c2ad3f57a7138fa54b9b613985b397b46880409b))
+
 ## 1.1.0 - 2026-12-29
 
 ### Features
