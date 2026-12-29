@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.3 - 2026-12-29
+
+### Fixes
+
+- Skills: count an address under every kind it is, not its first alone ([`c9ebee2`](https://github.com/vpndetection-io/hermes-plugin/commit/c9ebee22935a919338d137b1e2e01389c73743f9))
+- Skills: say before a file goes that a free key has only 10 of its addresses checked ([`c9ebee2`](https://github.com/vpndetection-io/hermes-plugin/commit/c9ebee22935a919338d137b1e2e01389c73743f9))
+
 ## 1.1.2 - 2026-12-29
 
 ### Fixes
