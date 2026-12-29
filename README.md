@@ -43,7 +43,7 @@ A free key tells a VPN, a Tor node and a privacy relay, and gives the country an
 
 ## What's in it
 
-- The VPNDetection MCP server at `https://mcp.vpndetection.io/mcp`, with seven tools that only read: `lookup_ip`, `lookup_ips`, `my_entitlement`, `list_databases`, `database_metadata`, `database_checksum` and `list_downloads`.
+- The VPNDetection MCP server at `https://mcp.vpndetection.io/mcp`, with ten tools that only read: `lookup_ip`, `lookup_ips`, `check_file`, `list_rows`, `lookup_provider`, `my_entitlement`, `list_databases`, `database_metadata`, `database_checksum` and `list_downloads`.
 - Four skills that say how to use them well:
   - `check-ips` checks one address or a list.
   - `review-traffic` goes through an export or a log and keeps each answer next to its record.
@@ -54,7 +54,7 @@ A free key tells a VPN, a Tor node and a privacy relay, and gives the country an
 
 The plugin is settings and Markdown, with no code, no telemetry and nothing in the background. Once it's on:
 
-- **To `https://mcp.vpndetection.io/mcp`** go the IP addresses and database IDs you ask about, and the user agent beside an address when there is one. Our server looks them up with your key and logs each request against it, as it does any API call.
+- **To `https://mcp.vpndetection.io/mcp`** go the IP addresses, VPN services and database IDs you ask about, and the user agent beside an address when there is one. Our server looks them up with your key and logs each request against it, as it does any API call. A file that Hermes checks with `check_file` goes there whole. We delete it as soon as it's read, and the checked copy within two days.
 - **To `https://api.vpndetection.io`** goes the sign-in, which Hermes makes, keeps and renews. It lets our server use the key you picked, and never shows it to Hermes. A key you set yourself is kept by Hermes and sent with every call.
 - **To the model you run Hermes on** go the answers, and whatever file you ask it to go through, such as an export or a log. Take out the columns it doesn't need.
 - **On your machine**, Hermes reads the files you point it at. For questions about a whole database, the `analyze-database` skill has it use our `vpndetection` command-line tool, if you've installed it and signed in to it, to download the file (some are several GB) and count in it. Those are ordinary terminal commands, so they go through Hermes's own approvals.
