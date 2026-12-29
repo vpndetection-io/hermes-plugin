@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.2 - 2026-12-29
+
+### Fixes
+
+- Skills: ask before more than 50 lookups go past the quota, and tell a bot that only claims its name ([`c95cd1e`](https://github.com/vpndetection-io/hermes-plugin/commit/c95cd1ee27313b346524ce6c2780fed0129e23d5))
+
 ## 1.1.1 - 2026-12-29
 
 ### Fixes
