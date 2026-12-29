@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.4 - 2026-12-29
+
+### Fixes
+
+- README: say that not every paid plan tells proxies ([`96e4715`](https://github.com/vpndetection-io/hermes-plugin/commit/96e4715e404172a144a000cb635458fce74e86ef))
+
 ## 1.1.3 - 2026-12-29
 
 ### Fixes
