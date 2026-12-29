@@ -2,6 +2,16 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.0 - 2026-12-29
+
+### Features
+
+- Skills: read a list answered short, and hand a file over whole ([`2d960bb`](https://github.com/vpndetection-io/hermes-plugin/commit/2d960bbfafc637c51fd9830b992c5da723a2f60c))
+
+### Fixes
+
+- review-traffic: say how much an ISP proxy weighs and how sure we are of it, and leave the decision to the reader ([`2d960bb`](https://github.com/vpndetection-io/hermes-plugin/commit/2d960bbfafc637c51fd9830b992c5da723a2f60c))
+
 ## 1.0.0 - 2026-12-28
 
 ### Features
