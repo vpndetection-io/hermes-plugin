@@ -39,7 +39,7 @@ Keep the quotes as they are, and on Windows use PowerShell. Hermes saves the key
 - "Here's yesterday's sign-up export. Put what each address hides behind next to its email."
 - "Which databases do we hold, and how big is the newest VPN one?"
 
-A free key tells a VPN, a Tor node and a privacy relay, and gives the country and network an address belongs to. Proxies, hosting servers and bots take a [paid plan](https://vpndetection.io/pricing?utm_source=readme&utm_medium=referral&utm_campaign=hermes-plugin). When your key doesn't cover something, Hermes is told to say so and never to call the address clean.
+A free key tells a VPN, a Tor node and a privacy relay, and gives the country and network an address belongs to. A [paid plan](https://vpndetection.io/pricing?utm_source=readme&utm_medium=referral&utm_campaign=hermes-plugin) names the VPN and tells servers and bots too, and a paid plan that includes them tells proxies. When your key doesn't cover something, Hermes is told to say so and never to call the address clean.
 
 ## What's in it
 
