@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.5 - 2026-12-30
+
+### Fixes
+
+- Skills: say how many of a hosting or proxy count are privacy relays, and that a null `hard_limit` never stops answers ([`4a2e20d`](https://github.com/vpndetection-io/hermes-plugin/commit/4a2e20d665c91b6a6c29a045dd75230ce38334e5))
+- database-files: read `starts` before calling a license expired, since one can be yet to begin ([`4a2e20d`](https://github.com/vpndetection-io/hermes-plugin/commit/4a2e20d665c91b6a6c29a045dd75230ce38334e5))
+
 ## 1.1.4 - 2026-12-29
 
 ### Fixes
