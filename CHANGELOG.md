@@ -2,6 +2,15 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.6 - 2026-12-31
+
+### Fixes
+
+- `check-ips` asks for a row for every address on its first call where a list is longer than 250, so its addresses aren't counted against your quota twice ([`bf01123`](https://github.com/vpndetection-io/hermes-plugin/commit/bf01123182373a68fd66a824656b5ed4482b0f3d))
+- `check-ips` and `review-traffic` say when a count of relays is partial ([`bf01123`](https://github.com/vpndetection-io/hermes-plugin/commit/bf01123182373a68fd66a824656b5ed4482b0f3d))
+- `review-traffic` calls a DNS server an open one only where it looks names up for anybody ([`bf01123`](https://github.com/vpndetection-io/hermes-plugin/commit/bf01123182373a68fd66a824656b5ed4482b0f3d))
+- `database-files` says what sharing an Open database asks of you: the name, the license and a link to each ([`bf01123`](https://github.com/vpndetection-io/hermes-plugin/commit/bf01123182373a68fd66a824656b5ed4482b0f3d))
+
 ## 1.1.5 - 2026-12-30
 
 ### Fixes
