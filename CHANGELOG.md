@@ -2,6 +2,15 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.7 - 2027-01-01
+
+### Fixes
+
+- `check-ips` and `review-traffic` call a count of privacy relays partial only where flagged addresses were left out of the list ([`a63ac9a`](https://github.com/vpndetection-io/hermes-plugin/commit/a63ac9a783059f9e099be58567682447df08cc69))
+- `review-traffic` asks for a row for every address on its first call where a list is longer than 250, and counts relays without looking the list up again, so your addresses aren't counted against your quota twice ([`a63ac9a`](https://github.com/vpndetection-io/hermes-plugin/commit/a63ac9a783059f9e099be58567682447df08cc69))
+- `review-traffic` reads whether a DNS server looks names up for anybody from the full result of an address, since a list's rows don't say ([`a63ac9a`](https://github.com/vpndetection-io/hermes-plugin/commit/a63ac9a783059f9e099be58567682447df08cc69))
+- `database-files` says what publishing a changed copy of an Open database, or something built on it, asks of you: the same license, and a note of what you changed ([`a63ac9a`](https://github.com/vpndetection-io/hermes-plugin/commit/a63ac9a783059f9e099be58567682447df08cc69))
+
 ## 1.1.6 - 2026-12-31
 
 ### Fixes
