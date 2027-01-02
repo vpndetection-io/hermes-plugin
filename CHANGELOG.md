@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.8 - 2027-01-02
+
+### Fixes
+
+- `check-ips` and `review-traffic` say a bot's operator, and whether it's verified, come with a paid plan that includes bot details ([`8249f4d`](https://github.com/vpndetection-io/hermes-plugin/commit/8249f4d07981535f0c4c15cb0ffee38c9128688c))
+- `review-traffic` says which other details need a paid plan that includes them, such as an ISP proxy's confidence and the company that uses an address, and that the relay and Tor details, the reverse DNS name and the RPKI status come with any key ([`8249f4d`](https://github.com/vpndetection-io/hermes-plugin/commit/8249f4d07981535f0c4c15cb0ffee38c9128688c))
+
 ## 1.1.7 - 2027-01-01
 
 ### Fixes
